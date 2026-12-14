@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://hqyyf7v2yrxd"]
+
+[node name="Node2D" type="Node2D" unique_id=1633712552]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=236473599]
+offset_right = 40.0
+offset_bottom = 40.0

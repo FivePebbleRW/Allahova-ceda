@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://bcl5fx11b3avk"]
+
+[ext_resource type="Texture2D" uid="uid://ukj3yjlvyl3m" path="res://assets/icon.svg" id="1_52uur"]
+[ext_resource type="Texture2D" uid="uid://cijcq1d4b4533" path="res://assets/ziveomilanivanovic (11).png" id="3_mtmiy"]
+[ext_resource type="Script" uid="uid://u43xg3mpq7xb" path="res://scenes/cetnici.gd" id="3_tl04r"]
+[ext_resource type="Script" uid="uid://bjn5h8o3y5acx" path="res://scenes/strelci.gd" id="4_hpg2j"]
+[ext_resource type="Texture2D" uid="uid://bp64x5mbh7p1j" path="res://assets/ziveomilanivanovic (12).png" id="4_ia0mw"]
+[ext_resource type="Texture2D" uid="uid://d0o3041suewju" path="res://assets/idlecetnik-Sheet.png" id="4_jwifh"]
+[ext_resource type="Texture2D" uid="uid://cabrjjh8s4886" path="res://assets/ziveomilanivanovic (13).png" id="5_h0bbv"]
+[ext_resource type="Texture2D" uid="uid://2b4ork52euwo" path="res://assets/n1.png" id="5_noepy"]
+[ext_resource type="Texture2D" uid="uid://biot7sacxppv0" path="res://assets/ziveomilanivanovic (14).png" id="6_1fu50"]
+[ext_resource type="Texture2D" uid="uid://cc8shrl214cbi" path="res://assets/n2.png" id="6_srg35"]
+[ext_resource type="Texture2D" uid="uid://ddittf2alxdjw" path="res://assets/n3.png" id="7_5ymdc"]
+[ext_resource type="Texture2D" uid="uid://wa51oo8iqhhm" path="res://assets/ziveomilanivanovic (15).png" id="7_gbw6s"]
+[ext_resource type="Texture2D" uid="uid://eddd2qujeypk" path="res://assets/ziveomilanivanovic (16).png" id="8_4qlx2"]
+[ext_resource type="Texture2D" uid="uid://gehs68fqky50" path="res://assets/n4.png" id="8_0814d"]
+[ext_resource type="Texture2D" uid="uid://kflox8ule8hu" path="res://assets/n5.png" id="9_mtv4k"]
+[ext_resource type="Texture2D" uid="uid://birdngsxiivku" path="res://assets/ziveomilanivanovic (17).png" id="9_q7063"]
+[ext_resource type="Texture2D" uid="uid://7jnhdg6di8vc" path="res://assets/n6.png" id="10_6bhlj"]
+[ext_resource type="Texture2D" uid="uid://b7qypee8ucd4n" path="res://assets/ziveomilanivanovic (18).png" id="10_7j0f6"]
+[ext_resource type="Texture2D" uid="uid://ckxq5qq4sf18p" path="res://assets/ziveomilanivanovic (19).png" id="11_80b3a"]
+[ext_resource type="Texture2D" uid="uid://f50of0n5xft4" path="res://assets/n7.png" id="11_nufei"]
+[ext_resource type="Texture2D" uid="uid://s3yteixbf8um" path="res://assets/ziveomilanivanovic (20).png" id="12_jarup"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tl04r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_jwifh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_noepy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_srg35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5ymdc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0814d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mtv4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6bhlj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nufei")
+}],
+"loop": 1,
+"name": &"napad",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lfsgj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_mtmiy")
+}],
+"loop": 1,
+"name": &"Default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_mtmiy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ia0mw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_h0bbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1fu50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gbw6s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4qlx2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_q7063")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7j0f6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_80b3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_jarup")
+}],
+"loop": 1,
+"name": &"napad",
+"speed": 5.0
+}]
+
+[node name="Bosanskavojska" type="Node2D" unique_id=2002034469]
+
+[node name="Cetnici" type="Node2D" parent="." unique_id=472772499]
+script = ExtResource("3_tl04r")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cetnici" unique_id=1862944367]
+
+[node name="ColorRect" type="ColorRect" parent="Cetnici" unique_id=1388667096]
+offset_left = 148.0
+offset_top = 69.0
+offset_right = 188.0
+offset_bottom = 109.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Cetnici" unique_id=1334356051]
+position = Vector2(249.00002, -21)
+scale = Vector2(2.5325005, 1.9545456)
+sprite_frames = SubResource("SpriteFrames_tl04r")
+animation = &"napad"
+
+[node name="Strelci" type="Node2D" parent="." unique_id=642810463]
+position = Vector2(86, 5)
+script = ExtResource("4_hpg2j")
+
+[node name="Sprite2D" type="Sprite2D" parent="Strelci" unique_id=753339812]
+
+[node name="ColorRect" type="ColorRect" parent="Strelci" unique_id=1986134624]
+offset_left = -6.0
+offset_top = 8.0
+offset_right = 34.0
+offset_bottom = 48.0
+
+[node name="artiljerija" type="Node2D" parent="." unique_id=2089402498]
+
+[node name="Sprite2D" type="Sprite2D" parent="artiljerija" unique_id=334759337]
+texture = ExtResource("1_52uur")
+
+[node name="ColorRect" type="ColorRect" parent="artiljerija" unique_id=296302651]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="artiljerija" unique_id=2008026150]
+position = Vector2(161, -61)
+sprite_frames = SubResource("SpriteFrames_lfsgj")
+animation = &"Default"
